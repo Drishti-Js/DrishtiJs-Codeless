@@ -1,5 +1,5 @@
 <p align="center">
-<img width="200" height="200" alt="Drishti JS logo" src="./assets/drishti-logo.svg" />
+<img width="200" height="200" alt="Drishti JS logo" src="./Drishti-logo.png" />
 </p>
 Drishti JS framework introduces a unified, modern way to build applications using <a href="https://bellard.org/quickjs/"> Quick JS</a> . It supports latest <a href="https://tc39.es/ecma262/"> ECMASCRIPT</a>
 
